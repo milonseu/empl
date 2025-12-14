@@ -1,0 +1,68 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+
+@model EmployeePortalWeb.Models.AddEmployeeViewModel
+
+@{
+    ViewData["Title"] = "Add New Employee";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card shadow-lg mt-5">
+            <div class="card-header bg-primary text-white d-md-flex justify-content-md-center">
+                <h3 class="mb-0"><i class="bi bi-person-plus-fill me-2 "></i> Add New Employee</h3>
+            </div>
+            <div class="card-body">
+
+                <form method="post">
+
+                    
+
+                    <div class="mb-3">
+                        
+                        <input asp-for="EmpName" type="text" class="form-control" placeholder="Enter name" />
+                        
+                    </div>
+
+                    <div class="mb-3">
+                        
+                        <input asp-for="Desig" type="text" class="form-control" placeholder="Enter Designation" />
+                        
+                    </div>
+
+                    <div class="mb-3">
+                        
+                        <input asp-for="Email" class="form-control" type="email" placeholder="Enter Email" />
+                        
+                    </div>
+
+                    <div class="mb-3">
+                        
+                        <input asp-for="Phone" class="form-control" type="text" placeholder="Enter Number" />
+                        
+                    </div>
+
+                    <hr />
+
+                    <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                        <button type="submit" class="btn btn-success me-md-2">
+                            <i class="bi bi-save me-1"></i> Submit
+                        </button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
